@@ -1,1 +1,1 @@
-[Siste](MockUp - Nytt Prognoseverktøy.pdf)
+[Siste](Wireframe_Nytt_Prognoseverktoy.pdf)
