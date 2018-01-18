@@ -1,1 +1,1 @@
-[Siste](Wireframe_Nytt_Prognoseverktoy.pdf)
+Her kommer info
